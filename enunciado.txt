@@ -1,0 +1,126 @@
+PROBLEMA: BÚSQUEDA DE TODOS LOS CAMINOS VÁLIDOS EN UNA GRILLA
+
+DESCRIPCIÓN
+
+Se dispone de una superficie rectangular representada por una grilla de 11 filas por 11 columnas.
+
+Las coordenadas válidas son:
+
+- Filas: 0 a 10
+- Columnas: 0 a 10
+
+Cada posición de la grilla se identifica mediante el par:
+
+(fila, columna)
+
+
+DATOS DE ENTRADA
+
+El usuario deberá ingresar:
+
+- Columna inicial
+- Columna final
+
+La posición inicial será:
+
+(10, columnaInicial)
+
+La posición final será:
+
+(0, columnaFinal)
+
+donde:
+
+0 <= columnaInicial <= 10
+0 <= columnaFinal <= 10
+
+
+MOVIMIENTOS PERMITIDOS
+
+Desde una posición (fila, columna) se puede realizar únicamente uno de los siguientes movimientos:
+
+1. IZQUIERDA
+   (fila, columna) -> (fila, columna - 2)
+
+2. DERECHA
+   (fila, columna) -> (fila, columna + 1)
+
+3. ARRIBA
+   (fila, columna) -> (fila - 2, columna)
+
+
+RESTRICCIONES
+
+1. Permanecer dentro de la grilla
+
+No se permiten movimientos que produzcan coordenadas fuera de los límites definidos.
+
+2. No repetir posiciones
+
+Durante un mismo camino, una posición solo puede visitarse una vez.
+
+Ejemplo inválido:
+
+(10,10)
+-> (10,8)
+-> (10,9)
+-> (10,10)
+
+La posición (10,10) ya había sido visitada.
+
+3. Máximo de movimientos consecutivos iguales
+
+No se permite realizar más de 3 movimientos consecutivos del mismo tipo.
+
+Ejemplos:
+
+IZQUIERDA
+IZQUIERDA
+IZQUIERDA
+
+Válido.
+
+IZQUIERDA
+IZQUIERDA
+IZQUIERDA
+IZQUIERDA
+
+Inválido.
+
+La misma regla aplica para los movimientos DERECHA y ARRIBA.
+
+
+OBJETIVO
+
+Determinar todos los caminos válidos que permitan llegar desde:
+
+(10, columnaInicial)
+
+hasta:
+
+(0, columnaFinal)
+
+cumpliendo todas las restricciones indicadas.
+
+
+RESULTADOS ESPERADOS
+
+Para cada camino válido se deberá obtener:
+
+- La secuencia completa de posiciones visitadas.
+- La secuencia de movimientos realizados.
+- La longitud total del camino (cantidad de movimientos).
+
+Adicionalmente se podrá informar:
+
+- Cantidad total de caminos encontrados.
+- Camino más corto.
+- Camino más largo.
+
+
+CONSIDERACIONES
+
+- Todos los movimientos tienen el mismo costo.
+- La búsqueda debe explorar todas las combinaciones posibles que cumplan las reglas.
+- El algoritmo debe evitar ciclos mediante el control de posiciones visitadas.
+- La solución debe ser escalable para poder utilizarse posteriormente en grillas de mayor tamaño.

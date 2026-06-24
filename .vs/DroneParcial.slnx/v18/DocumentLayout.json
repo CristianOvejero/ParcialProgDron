@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\sql\\script.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:sql\\script.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\services\\dronesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:services\\dronesolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\droneparcial.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:droneparcial.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|c:\\users\\josephine\\desktop\\droneparcial\\models\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{645E2967-1A08-4DC6-BF70-962826DD74E2}|DroneParcial.csproj|solutionrelative:models\\movimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "script.sql",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Sql\\script.sql",
+              "RelativeDocumentMoniker": "Sql\\script.sql",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Sql\\script.sql",
+              "RelativeToolTip": "Sql\\script.sql",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-06-24T17:13:00.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DroneParcial",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\DroneParcial.csproj",
+              "RelativeDocumentMoniker": "DroneParcial.csproj",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\DroneParcial.csproj",
+              "RelativeToolTip": "DroneParcial.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-24T17:10:35.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-24T17:11:43.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DroneSolver.cs",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Services\\DroneSolver.cs",
+              "RelativeDocumentMoniker": "Services\\DroneSolver.cs",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Services\\DroneSolver.cs",
+              "RelativeToolTip": "Services\\DroneSolver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:09:33.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:01:25.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "Services\\DatabaseService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAhwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:05:51.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Movimiento.cs",
+              "DocumentMoniker": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Models\\Movimiento.cs",
+              "RelativeDocumentMoniker": "Models\\Movimiento.cs",
+              "ToolTip": "C:\\Users\\Josephine\\Desktop\\DroneParcial\\Models\\Movimiento.cs",
+              "RelativeToolTip": "Models\\Movimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:09:00.19Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
