@@ -25,7 +25,7 @@ int x;
 
 do
 {
-    Console.Write("Posición inicial X (entre 0 y 4): ");
+    Console.Write($"Posición inicial X (entre 0 y {n - 1}): ");
 }
 while (!int.TryParse(Console.ReadLine(), out x) ||
        x < 0 ||
@@ -35,7 +35,7 @@ int y;
 
 do
 {
-    Console.Write("Posición inicial Y (entre 0 y 4): ");
+    Console.Write($"Posición inicial Y (entre 0 y {n - 1}): ");
 }
 while (!int.TryParse(Console.ReadLine(), out y) ||
        y < 0 ||

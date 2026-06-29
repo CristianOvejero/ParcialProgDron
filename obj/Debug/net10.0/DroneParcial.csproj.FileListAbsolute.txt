@@ -1,8 +1,4 @@
-C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.csproj.AssemblyReference.cache
-C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.AssemblyInfoInputs.cache
-C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.AssemblyInfo.cs
-C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.csproj.CoreCompileInputs.cache
+C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\appsettings.json
 C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\DroneParcial.exe
 C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\DroneParcial.deps.json
 C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\DroneParcial.runtimeconfig.json
@@ -21,10 +17,15 @@ C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\Microsoft.Extensions.L
 C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\Microsoft.Extensions.Primitives.dll
 C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\Newtonsoft.Json.dll
 C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\Npgsql.dll
+C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.csproj.AssemblyReference.cache
+C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.AssemblyInfoInputs.cache
+C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.AssemblyInfo.cs
+C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.csproj.CoreCompileInputs.cache
+C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.sourcelink.json
 C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DronePar.F844266A.Up2Date
 C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.dll
 C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\refint\DroneParcial.dll
 C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.pdb
 C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\DroneParcial.genruntimeconfig.cache
 C:\Users\Josephine\Desktop\DroneParcial\obj\Debug\net10.0\ref\DroneParcial.dll
-C:\Users\Josephine\Desktop\DroneParcial\bin\Debug\net10.0\appsettings.json

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DroneParcial")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+088db267a47823d7cf648233ba8a1fb1720a40e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("DroneParcial")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DroneParcial")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
